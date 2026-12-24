@@ -1,0 +1,9 @@
+version: 2
+sources:
+- name: clinic
+  database: SYNTHETIC_HEALTHCARE_DATA_CLINICAL_AND_CLAIMS
+  schema: SILVER
+  tables:
+    - name: patients
+    - name: claims
+    - name: encounters
